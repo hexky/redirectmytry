@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://mytry.cc.cd",
+      "destination": "https://mytry.my.id",
       "permanent": true
     }
   ]
